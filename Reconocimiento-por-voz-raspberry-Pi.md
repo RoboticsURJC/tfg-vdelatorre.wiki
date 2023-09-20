@@ -30,7 +30,7 @@ Si no se dispone de conexión a Internet, no funcionarán los programas de prueb
 
 ![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/Python_3_IDLE)
 
-![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imagénes/ruido)
+![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/ruido)
 
 ![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/alsamixer1)
 ![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/alsamixer2)
