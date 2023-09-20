@@ -26,6 +26,8 @@ sudo apt-get install flac
 
 Si no se dispone de conexión a Internet, no funcionarán los programas de prueba.
 
+![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Im%C3%A1genes/Thonny_Python_IDE)
+
 
 
 
