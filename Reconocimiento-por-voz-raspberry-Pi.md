@@ -24,11 +24,23 @@ reconocer. En la mayoría de Linux ya está instalado este paquete pero en la Ra
 sudo apt-get install flac
 ```
 
-Si no se dispone de conexión a Internet, no funcionarán los programas de prueba.
+Si se ejecutan los programas de prueba en el entorno de programación Thonny Python IDE, se observa que es capaz de reconocer lo que 
+se envía a través del micrófono pero con multitud de warnings y errores, esto se debe a lo ya explicado previamente y que en 
+comparación con el entorno Python 3(IDLE), es menos conveniente ya que en este último no da ningún tipo de problemas como se 
+puede observar en la siguientes imágenes:   
 
 ![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/Thonny_Python_IDE)
 
+
+
 ![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/Python_3_IDLE)
+
+Otro aspecto a tener en cuenta es sobre que pasa si el micrófono no detecta con exactitud lo que se desea decir, en este caso o 
+si detecta mucho ruido, saltará una excepción sobre que no se ha podido realizar la traducción en la API de Google, por lo que será importante manejar esta excepción en este tipo de casos como se puede apreciar en el segundo programa. En el resto de casos en los que
+sí consiga realizar la traducción, se indicará su respectiva probabilidad de acierto y si supera dicho umbral se imprimirá por pantalla.
+Hay casos en los será necesario repetir el comando por voz varias veces ya que puede que en algunas ocasiones lo detecte con un umbral bajo.     
+
+Si no se dispone de conexión a Internet, no funcionarán los programas de prueba, es decir, no se realizará la traducción del comando por voz y se imprimirá como que hay ruido, ya que se necesita la API de Google para reconocer los comandos envidados a través del micrófono.
 
 ![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/ruido)
 
