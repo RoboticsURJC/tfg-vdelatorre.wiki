@@ -44,6 +44,10 @@ Si no se dispone de conexión a Internet, no funcionarán los programas de prueb
 
 ![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/ruido)
 
+
+Si con todo esto no se obtiene ningún resultado, es recomendable usar alsamixer en el terminal con el cual se podrá cambiar las configuraciones del micrófono presionando el F6, ya que puede que se tenga seleccionada otra entrada que no sea la de nuestro micrófono o que los niveles de audio del mismo estén muy bajos.
+
+
 ![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/alsamixer1)
 ![](https://github.com/RoboticsURJC/tfg-vdelatorre/blob/main/Imágenes/alsamixer2)
 
